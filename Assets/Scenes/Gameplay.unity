@@ -1908,7 +1908,7 @@ AudioSource:
   m_Resource: {fileID: 8300000, guid: 08e24e70ac3c5e547824c6ea43c1ea6d, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.35
-  m_Pitch: 1.1
+  m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
@@ -3967,7 +3967,7 @@ MonoBehaviour:
   cpuPaddleSound: {fileID: 8300000, guid: 020d71dade78547fbb3ec42362634bf4, type: 3}
   gameOverSound: {fileID: 8300000, guid: 45ab5aee7ada7224fb0987bd8b55bb70, type: 3}
   effectsSource: {fileID: 937238870}
-  soundEffectsVolume: 0.8
+  soundEffectsVolume: 0.85
 --- !u!1 &2097128498
 GameObject:
   m_ObjectHideFlags: 0
