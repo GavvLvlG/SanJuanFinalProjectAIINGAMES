@@ -1612,7 +1612,7 @@ AudioSource:
   m_Resource: {fileID: 8300000, guid: 8d31f59875d4d7340a9cb28d10f8864b, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.35
-  m_Pitch: 1.1
+  m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
@@ -2152,7 +2152,7 @@ AudioSource:
   m_Resource: {fileID: 8300000, guid: 08e24e70ac3c5e547824c6ea43c1ea6d, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.35
-  m_Pitch: 1.1
+  m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
